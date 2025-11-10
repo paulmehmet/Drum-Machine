@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a2a6c, #b21f1f, #fdbb2d);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  text-align: center;
+}
+
+h1 {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+.controls {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button {
+  background: #222;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  color: white;
+  font-size: 1em;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #fff;
+  color: #222;
+}
+
+input[type="range"] {
+  vertical-align: middle;
+}
+
+.drum-machine {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 20px;
+}
+
+.pad {
+  background: #111;
+  border: 3px solid #fff;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.4em;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  box-shadow: 0 0 10px #fff;
+}
+
+.pad small {
+  display: block;
+  font-size: 0.7em;
+  opacity: 0.8;
+}
+
+.pad.active {
+  background: #fff;
+  color: #000;
+  transform: scale(1.1);
+  box-shadow: 0 0 30px #fff;
+}
+
+footer {
+  margin-top: 20px;
+  opacity: 0.8;
+  font-size: 0.9em;
+}
